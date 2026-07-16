@@ -1,0 +1,211 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  background: #101820;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* App */
+.app {
+  width: 700px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  color: white;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #d1d5db;
+  font-size: 18px;
+}
+
+/* Score Board */
+.score-board {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+  padding: 10px 20px;
+  background: #1f2937;
+  border-radius: 10px;
+}
+
+.score-board h1,
+.score-board h2 {
+  color: white;
+}
+
+/* Game Board */
+.game-board {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  background: #1f2937;
+  border: 3px solid white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Enemy Row */
+.enemy-row {
+  display: flex;
+  justify-content: space-around;
+  font-size: 45px;
+  margin-top: 20px;
+}
+
+/* Individual Enemy */
+.enemy {
+  position: absolute;
+  top: 40px;
+  transform: translateX(-50%);
+  font-size: 45px;
+}
+
+/* Spaceship */
+.spaceship {
+  position: absolute;
+  bottom: 20px;
+  transform: translateX(-50%);
+  font-size: 60px;
+  transition: left 0.2s ease;
+}
+
+/* Laser */
+.laser {
+  position: absolute;
+  bottom: 80px;
+  transform: translateX(-50%);
+  font-size: 30px;
+  animation: shoot 0.4s linear forwards;
+}
+
+/* Laser Animation */
+@keyframes shoot {
+  from {
+    bottom: 80px;
+  }
+
+  to {
+    bottom: 400px;
+  }
+}
+
+/* Controls */
+.controls {
+  margin-top: 25px;
+}
+
+.controls button {
+  margin: 8px;
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  background: #1d4ed8;
+}
+
+/* Game Over */
+.game-over {
+  margin-top: 25px;
+}
+
+.game-over h2 {
+  color: #ef4444;
+}
+
+.game-over button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.game-over button:hover {
+  background: #16a34a;
+}
+
+.game-over {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.game-over h1 {
+  color: red;
+  font-size: 40px;
+}
+
+.game-over button {
+  padding: 12px 25px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.game-over {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.game-over h2 {
+  color: red;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.game-over button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.game-over button:hover {
+  background-color: #1d4ed8;
+}
+
+.enemy {
+
+  position: absolute;
+
+  transform: translateX(-50%);
+
+  font-size: 55px;
+
+  transition: top .2s linear;
+
+}
+
+.game-board {
+
+  background: linear-gradient(#020617, #111827);
+
+}
